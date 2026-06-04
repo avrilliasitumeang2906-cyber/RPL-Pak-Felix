@@ -1,4 +1,12 @@
 function calculateGrade(score) {
+    if (typeof score !== "number") {
+        return "Input harus berupa angka";
+    }
+
+    if (score < 0 || score > 100) {
+        return "Nilai harus antara 0 sampai 100";
+    }
+
     if (score >= 85) {
         return "A";
     }
@@ -20,4 +28,4 @@ function calculateGrade(score) {
 
 const studentScore = 75;
 
-console.log(calculateGrade(studentScore));
+console.log(`Nilai Huruf: ${calculateGrade(studentScore)}`);
