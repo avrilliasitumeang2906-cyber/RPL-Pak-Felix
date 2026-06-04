@@ -1,14 +1,14 @@
-function nilai(n) {
-    if (n >= 85) {
+function calculateGrade(score) {
+    if (score >= 85) {
         return "A";
     } else {
-        if (n >= 70) {
+        if (score >= 70) {
             return "B";
         } else {
-            if (n >= 60) {
+            if (score >= 60) {
                 return "C";
             } else {
-                if (n >= 50) {
+                if (score >= 50) {
                     return "D";
                 } else {
                     return "E";
@@ -18,4 +18,6 @@ function nilai(n) {
     }
 }
 
-console.log(nilai(75));
+const studentScore = 75;
+
+console.log(calculateGrade(studentScore));
